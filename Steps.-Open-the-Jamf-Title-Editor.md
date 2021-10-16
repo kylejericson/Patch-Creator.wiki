@@ -2,7 +2,7 @@ Open the Jamf Title Editor.
 
 ![](https://github.com/kylejericson/Patch-Creator/raw/main/Wiki-Images/1.png)
 
-Click Patch Definitions
+Click Patch Definitions --> New
 
 ![](https://github.com/kylejericson/Patch-Creator/raw/main/Wiki-Images/2.png) 
 
